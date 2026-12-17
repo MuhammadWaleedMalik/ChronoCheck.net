@@ -23,12 +23,14 @@ const languageMap = {
 interface HeaderContent {
   logoAlt: string;
   nav: {
-    teams: string;
-    fans: string;
-    titanGps: string;
-    liveGames: string;
-    analytics: string;
-    makeGames: string;
+    teams?: string;
+    fans?: string;
+    titanGps?: string;
+    liveGames?: string;
+    analytics?: string;
+    makeGames?: string;
+    Solutions?: string;
+    Service?: string;
     login: string;
     signup: string;
     logout: string;
@@ -57,7 +59,7 @@ const Header: React.FC = () => {
         link.rel = 'icon';
         document.head.appendChild(link);
       }
-      link.href = websiteInfo?.favicon ?? '/favicon.ico';
+      link.href = '/lblfibebl.png';
     };
 
     setFavicon();

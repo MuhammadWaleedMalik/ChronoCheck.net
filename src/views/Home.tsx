@@ -96,7 +96,7 @@ const Home: React.FC = () => {
   const defaultContent = languageMap.en as HomeContent;
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
 
-  const pageContent = useMemo(() => {
+  const pageContent = useMemo<HomeContent>(() => {
     return languageMap[currentLanguage?.code as keyof typeof languageMap] || defaultContent;
   }, [currentLanguage?.code]);
 
